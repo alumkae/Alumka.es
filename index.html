@@ -3,979 +3,205 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<meta name="description" content="ALUMKA en Gilet, Sagunto y Valencia. Ventanas y puertas de aluminio y PVC, toldos, persianas, mosquiteras, pérgolas, cerrajería y mantenimiento. Solicita presupuesto.">
-
+<meta name="description" content="ALUMKA en Gilet, Sagunto y Valencia. Ventanas y puertas de aluminio y PVC, cortinas de cristal, mamparas, barandillas de vidrio, toldos, pérgolas, persianas, mosquiteras, cerrajería, reparaciones y mantenimiento. Solicita presupuesto.">
 <meta name="theme-color" content="#102c53">
-
-<title>ALUMKA | Carpintería de aluminio y PVC, toldos y persianas</title>
-
+<title>ALUMKA | Aluminio, PVC, cristal, toldos y pérgolas</title>
 <style>
-*{
-box-sizing:border-box;
-}
-
-html{
-scroll-behavior:smooth;
-scroll-padding-top:85px;
-}
-
-body{
-margin:0;
-font-family:Arial,sans-serif;
-color:#172033;
-line-height:1.6;
-}
-
-a{
-text-decoration:none;
-}
-
-.w{
-width:min(1150px,92%);
-margin:auto;
-}
-
-/* CABECERA */
-
-header{
-position:sticky;
-top:0;
-z-index:10;
-background:#fff;
-box-shadow:0 2px 15px #0002;
-}
-
-nav{
-min-height:72px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:15px;
-}
-
-.logo{
-font-size:30px;
-font-weight:900;
-color:#101820;
-letter-spacing:1px;
-}
-
-.logo span{
-color:#1761b0;
-}
-
-nav div{
-display:flex;
-gap:22px;
-flex-wrap:wrap;
-}
-
-nav div a{
-color:#172033;
-font-weight:700;
-font-size:14px;
-}
-
-/* PORTADA */
-
-.hero{
-min-height:570px;
-color:#fff;
-background:
-linear-gradient(90deg,#071a35ed,#102c5390),
-url('01-ventanas-puertas-aluminio-pvc.jpg')
-center/cover;
-display:flex;
-align-items:center;
-}
-
-.hero-content{
-padding:75px 0;
-max-width:780px;
-}
-
-.hero small{
-font-weight:700;
-letter-spacing:1px;
-}
-
-h1{
-font-size:clamp(40px,7vw,68px);
-line-height:1.08;
-margin:18px 0;
-}
-
-.hero p{
-font-size:20px;
-max-width:680px;
-}
-
-.btn{
-display:inline-block;
-padding:13px 21px;
-border-radius:7px;
-font-weight:800;
-margin:8px 8px 0 0;
-}
-
-.white{
-background:#fff;
-color:#123c75;
-}
-
-.blue{
-background:#1455a0;
-color:#fff;
-}
-
-/* SECCIONES */
-
-section{
-padding:72px 0;
-}
-
-.grey{
-background:#f3f6fa;
-}
-
-.title{
-text-align:center;
-margin-bottom:36px;
-}
-
-.title h2{
-font-size:clamp(28px,4vw,38px);
-margin:0 0 8px;
-line-height:1.2;
-}
-
-.title p{
-color:#687386;
-}
-
-/* SERVICIOS */
-
-.grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:22px;
-}
-
-.card{
-background:#fff;
-border-radius:12px;
-overflow:hidden;
-border:1px solid #e5e9ef;
-box-shadow:0 5px 20px #0000000b;
-}
-
-.card img{
-width:100%;
-height:235px;
-object-fit:cover;
-display:block;
-}
-
-.card-content{
-padding:22px;
-}
-
-.ico{
-font-size:28px;
-}
-
-.card h3{
-font-size:20px;
-line-height:1.3;
-margin:8px 0;
-}
-
-.card p{
-color:#657186;
-font-size:15px;
-margin-bottom:0;
-}
-
-/* SOBRE ALUMKA */
-
-.about{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:42px;
-align-items:center;
-}
-
-.about-box{
-background:#f3f6fa;
-padding:35px;
-border-radius:14px;
-}
-
-.about h2{
-font-size:clamp(30px,4vw,40px);
-line-height:1.15;
-margin-top:0;
-}
-
-.about li{
-margin:10px 0;
-font-weight:700;
-}
-
-/* GALERÍA */
-
-.gallery{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:20px;
-}
-
-.gallery figure{
-margin:0;
-background:#fff;
-border-radius:10px;
-overflow:hidden;
-box-shadow:0 4px 15px #0000000b;
-}
-
-.gallery img,
-.gallery video{
-width:100%;
-height:280px;
-object-fit:cover;
-display:block;
-}
-
-.gallery video{
-background:#000;
-}
-
-.gallery figcaption{
-padding:14px 15px;
-font-weight:700;
-}
-
-/* OPINIONES */
-
-.reviews{
-max-width:850px;
-margin:auto;
-text-align:center;
-background:#fff;
-border:1px solid #e5e9ef;
-border-radius:14px;
-padding:35px;
-box-shadow:0 5px 20px #0000000b;
-}
-
-.reviews p{
-color:#657186;
-}
-
-.stars{
-font-size:30px;
-color:#f5a623;
-letter-spacing:4px;
-}
-
-/* CONTACTO */
-
-.cta{
-background:#0b2040;
-color:#fff;
-text-align:center;
-}
-
-.cta h2{
-font-size:clamp(29px,4vw,40px);
-margin-top:0;
-}
-
-.contact{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:18px;
-}
-
-.contact div{
-background:#f3f6fa;
-padding:22px;
-border-radius:10px;
-overflow-wrap:anywhere;
-}
-
-.contact a{
-font-weight:800;
-color:#1455a0;
-}
-
-/* PIE */
-
-footer{
-background:#061126;
-color:#ccd6e8;
-text-align:center;
-padding:28px 15px;
-font-size:14px;
-}
-
-/* WHATSAPP FLOTANTE */
-
-.float{
-position:fixed;
-right:15px;
-bottom:15px;
-background:#20bd5a;
-color:#fff;
-padding:13px 19px;
-border-radius:30px;
-font-weight:900;
-z-index:15;
-box-shadow:0 4px 15px #0003;
-}
-
-/* TABLET */
-
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Arial,sans-serif;color:#172033;line-height:1.6}
+a{text-decoration:none}
+.w{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 2px 15px #0002}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:30px;font-weight:900;color:#101820;letter-spacing:1px}
+.logo span{color:#1761b0}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{color:#172033;font-weight:700;font-size:14px}
+.hero{min-height:570px;color:#fff;background:linear-gradient(90deg,#071a35ed,#102c5390),url('01-ventanas-puertas-aluminio-pvc.jpg') center/cover;display:flex;align-items:center}
+.hero-content{padding:75px 0;max-width:780px}
+.hero small{font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.08;margin:18px 0}
+.hero p{font-size:20px;max-width:680px}
+.btn{display:inline-block;padding:13px 21px;border-radius:7px;font-weight:800;margin:8px 8px 0 0;border:0;cursor:pointer;font-size:15px}
+.white{background:#fff;color:#123c75}.blue{background:#1455a0;color:#fff}
+section{padding:72px 0}.grey{background:#f3f6fa}
+.title{text-align:center;margin:0 auto 36px;max-width:760px}
+.title h2{font-size:clamp(28px,4vw,38px);margin:0 0 8px;line-height:1.2}
+.title p{color:#687386}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e5e9ef;box-shadow:0 5px 20px #0000000b}
+.card img{width:100%;height:225px;object-fit:cover;display:block;background:#e8edf4}
+.card-content{padding:21px}
+.ico{font-size:27px}
+.card h3{font-size:19px;line-height:1.3;margin:7px 0}
+.card p{color:#657186;font-size:15px;margin-bottom:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.about-box{background:#f3f6fa;padding:35px;border-radius:14px}
+.about h2{font-size:clamp(30px,4vw,40px);line-height:1.15;margin-top:0}
+.about li{margin:10px 0;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 15px #0000000b}
+.gallery img,.gallery video{width:100%;height:265px;object-fit:cover;display:block;background:#e8edf4}
+.gallery figcaption{padding:14px 15px;font-weight:700}
+.reviews{max-width:850px;margin:auto;text-align:center;background:#fff;border:1px solid #e5e9ef;border-radius:14px;padding:35px;box-shadow:0 5px 20px #0000000b}
+.reviews p{color:#657186}.stars{font-size:30px;color:#f5a623;letter-spacing:4px}
+.cta{background:#0b2040;color:#fff;text-align:center}.cta h2{font-size:clamp(29px,4vw,40px);margin-top:0}
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.contact>div{background:#f3f6fa;padding:22px;border-radius:10px;overflow-wrap:anywhere}
+.contact a{font-weight:800;color:#1455a0}
+.form-wrap{max-width:820px;margin:auto;background:#fff;border:1px solid #e3e8ef;border-radius:16px;padding:clamp(22px,4vw,38px);box-shadow:0 8px 28px #0000000b}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-weight:700;font-size:14px}
+input,textarea{width:100%;font:inherit;padding:13px 14px;border:1px solid #cbd4e1;border-radius:8px;background:#fff;color:#172033}
+input:focus,textarea:focus{outline:2px solid #8bb9ed;border-color:#1455a0}
+textarea{min-height:145px;resize:vertical}
+.form-note{font-size:13px;color:#687386;margin:12px 0 0}
+.form-submit{background:#1455a0;color:#fff;width:100%;margin:18px 0 0;padding:15px}
+footer{background:#061126;color:#ccd6e8;text-align:center;padding:28px 15px;font-size:14px}
+.float{position:fixed;right:15px;bottom:15px;background:#20bd5a;color:#fff;padding:13px 19px;border-radius:30px;font-weight:900;z-index:15;box-shadow:0 4px 15px #0003}
 @media(max-width:850px){
-
-.grid{
-grid-template-columns:repeat(2,minmax(0,1fr));
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:1fr}.contact{grid-template-columns:1fr}
+nav{padding:12px 0;align-items:flex-start;flex-direction:column}.links{gap:14px!important}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
-.about{
-grid-template-columns:1fr;
-}
-
-.contact{
-grid-template-columns:1fr;
-}
-
-nav{
-padding:12px 0;
-align-items:flex-start;
-flex-direction:column;
-}
-
-nav div{
-gap:15px;
-}
-
-.gallery{
-grid-template-columns:repeat(2,minmax(0,1fr));
-}
-
-}
-
-/* MÓVIL */
-
 @media(max-width:560px){
-
-.grid,
-.gallery{
-grid-template-columns:1fr;
+.grid,.gallery,.form-grid{grid-template-columns:1fr}
+section{padding:52px 0}.hero{min-height:510px}.hero p{font-size:17px}
+.card img{height:230px}.gallery img,.gallery video{height:250px}
+.float{right:10px;bottom:10px}.reviews{padding:24px 18px}.about-box{padding:25px}
+nav .links a{font-size:13px}
 }
-
-section{
-padding:52px 0;
-}
-
-.hero{
-min-height:510px;
-}
-
-.hero p{
-font-size:17px;
-}
-
-.card img{
-height:230px;
-}
-
-.gallery img,
-.gallery video{
-height:250px;
-}
-
-.float{
-right:10px;
-bottom:10px;
-}
-
-.reviews{
-padding:24px 18px;
-}
-
-.about-box{
-padding:25px;
-}
-
-nav div a{
-font-size:13px;
-}
-
-}
-
 </style>
 </head>
-
 <body>
-
-<!-- CABECERA -->
-
 <header>
 <nav class="w">
-
-<a class="logo" href="#inicio">
-ALUM<span>KA</span>
-</a>
-
-<div>
-<a href="#servicios">Servicios</a>
-<a href="#trabajos">Trabajos</a>
-<a href="#opiniones">Opiniones</a>
-<a href="#contacto">Contacto</a>
+<a class="logo" href="#inicio">ALUM<span>KA</span></a>
+<div class="links">
+<a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#presupuesto">Presupuesto</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a>
 </div>
-
 </nav>
 </header>
 
 <main>
-
-<!-- PORTADA -->
-
 <section class="hero" id="inicio">
-
 <div class="w hero-content">
-
 <small>GILET · SAGUNTO · VALENCIA Y ALREDEDORES</small>
-
-<h1>Calidad, experiencia y soluciones a medida</h1>
-
-<p>
-Carpintería de aluminio y PVC, toldos, persianas,
-mosquiteras, pérgolas, puertas de seguridad,
-cerrajería y mantenimiento.
-</p>
-
-<a class="btn white"
-href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20pedir%20un%20presupuesto."
-target="_blank"
-rel="noopener">
-PEDIR PRESUPUESTO
-</a>
-
-<a class="btn blue" href="tel:+34641621259">
-641 621 259
-</a>
-
+<h1>Soluciones a medida para tu hogar y negocio</h1>
+<p>Carpintería de aluminio y PVC, cristalería, toldos, pérgolas, persianas, cerrajería, instalación, reparación y mantenimiento.</p>
+<a class="btn white" href="#presupuesto">SOLICITAR PRESUPUESTO</a>
+<a class="btn blue" href="tel:+34641621259">641 621 259</a>
 </div>
 </section>
-
-<!-- SERVICIOS -->
 
 <section id="servicios">
-
 <div class="w">
-
-<div class="title">
-<h2>Nuestros servicios</h2>
-<p>Soluciones a medida para tu vivienda o negocio.</p>
-</div>
-
+<div class="title"><h2>Nuestros servicios</h2><p>Instalación, reparación y mantenimiento con atención cercana y soluciones adaptadas a cada proyecto.</p></div>
 <div class="grid">
-
-<!-- 1 -->
-
-<article class="card">
-
-<img src="01-ventanas-puertas-aluminio-pvc.jpg"
-alt="Ventanas y puertas de aluminio y PVC ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🪟</div>
-
-<h3>Ventanas y puertas de aluminio y PVC</h3>
-
-<p>
-Ventanas, puertas, balconeras y cerramientos a medida
-para mejorar el aislamiento, el confort y la estética
-de tu vivienda.
-</p>
-
-</div>
-</article>
-
-<!-- 2 -->
-
-<article class="card">
-
-<img src="02-toldos-extensibles.jpg"
-alt="Toldos extensibles ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">☀️</div>
-
-<h3>Toldos extensibles</h3>
-
-<p>
-Protección solar para terrazas, balcones y patios,
-adaptada a las medidas y necesidades de tu espacio.
-</p>
-
-</div>
-</article>
-
-<!-- 3 -->
-
-<article class="card">
-
-<img src="03-toldos-punto-recto.jpg"
-alt="Toldos de punto recto ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🏠</div>
-
-<h3>Toldos de punto recto</h3>
-
-<p>
-Una solución práctica para ventanas y fachadas que
-ayuda a reducir la entrada directa del sol.
-</p>
-
-</div>
-</article>
-
-<!-- 4 -->
-
-<article class="card">
-
-<img src="04-toldos-planos.jpg"
-alt="Toldos planos para terrazas y patios"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🌤️</div>
-
-<h3>Toldos planos</h3>
-
-<p>
-Protección para terrazas, patios y espacios exteriores
-con propuestas adaptadas a cada proyecto.
-</p>
-
-</div>
-</article>
-
-<!-- 5 -->
-
-<article class="card">
-
-<img src="05-persianas-enrollables.jpg"
-alt="Persianas enrollables ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🪟</div>
-
-<h3>Persianas enrollables</h3>
-
-<p>
-Instalación, sustitución y reparación de persianas
-para regular la luz, ganar privacidad y mantenerlas
-en buen estado.
-</p>
-
-</div>
-</article>
-
-<!-- 6 -->
-
-<article class="card">
-
-<img src="06-puertas-seguridad.jpg"
-alt="Puertas de entrada de seguridad"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🔐</div>
-
-<h3>Puertas de seguridad</h3>
-
-<p>
-Puertas de entrada para viviendas y negocios.
-Asesoramiento sobre modelos, acabados y sistemas
-de cierre.
-</p>
-
-</div>
-</article>
-
-<!-- 7 -->
-
-<article class="card">
-
-<img src="07-cerrajeria.jpg"
-alt="Trabajos de cerrajería ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🔒</div>
-
-<h3>Cerrajería</h3>
-
-<p>
-Trabajos metálicos, rejas, vallas, puertas de acceso
-y soluciones adaptadas a cada cliente.
-</p>
-
-</div>
-</article>
-
-<!-- 8 -->
-
-<article class="card">
-
-<img src="08-mantenimiento-reparaciones.jpg"
-alt="Mantenimiento y reparaciones ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🛠️</div>
-
-<h3>Mantenimiento y reparaciones</h3>
-
-<p>
-Reparaciones de persianas, toldos, ventanas y puertas,
-además de mantenimiento para viviendas, comunidades
-y locales.
-</p>
-
-</div>
-</article>
-
-<!-- 9 -->
-
-<article class="card">
-
-<img src="09-mosquiteras.jpg"
-alt="Mosquiteras plisadas y enrollables ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🦟</div>
-
-<h3>Mosquiteras enrollables y plisadas</h3>
-
-<p>
-Fabricación e instalación de mosquiteras a medida
-para ventanas y puertas. Protección contra insectos
-y comodidad para tu hogar.
-</p>
-
-</div>
-</article>
-
-<!-- 10 -->
-
-<article class="card">
-
-<img src="10-pergola.jpg"
-alt="Pérgola ALUMKA"
-loading="lazy">
-
-<div class="card-content">
-
-<div class="ico">🌿</div>
-
-<h3>Pérgolas y cerramientos</h3>
-
-<p>
-Soluciones para disfrutar de terrazas y espacios
-exteriores, con opciones adaptadas a cada espacio.
-</p>
-
-</div>
-</article>
-
+<article class="card"><img src="01-ventanas-puertas-aluminio-pvc.jpg" alt="Ventanas y puertas de aluminio y PVC" loading="lazy"><div class="card-content"><div class="ico">🪟</div><h3>Ventanas y puertas de aluminio y PVC</h3><p>Ventanas, puertas, balconeras y cerramientos a medida para mejorar el aislamiento, el confort y la estética.</p></div></article>
+<article class="card"><img src="11-cortinas-cristal.jpg" alt="Cortinas de cristal instaladas" loading="lazy"><div class="card-content"><div class="ico">🏙️</div><h3>Cortinas de cristal</h3><p>Cerramientos acristalados para terrazas y balcones, con soluciones adaptadas a cada espacio.</p></div></article>
+<article class="card"><img src="12-mamparas.jpg" alt="Mamparas de baño" loading="lazy"><div class="card-content"><div class="ico">🚿</div><h3>Mamparas de baño</h3><p>Instalación de mamparas a medida para renovar tu baño y aprovechar mejor el espacio.</p></div></article>
+<article class="card"><img src="13-barandillas-vidrio.jpg" alt="Barandillas de vidrio" loading="lazy"><div class="card-content"><div class="ico">🪟</div><h3>Barandillas de vidrio</h3><p>Barandillas acristaladas para balcones, terrazas y escaleras, con acabados cuidados.</p></div></article>
+<article class="card"><img src="02-toldos-extensibles.jpg" alt="Toldos extensibles" loading="lazy"><div class="card-content"><div class="ico">☀️</div><h3>Toldos</h3><p>Toldos extensibles, de punto recto y planos para proteger terrazas, balcones, patios y ventanas.</p></div></article>
+<article class="card"><img src="10-pergola.jpg" alt="Pérgola instalada" loading="lazy"><div class="card-content"><div class="ico">🌿</div><h3>Pérgolas y cerramientos</h3><p>Pérgolas y soluciones para disfrutar de terrazas y espacios exteriores durante todo el año.</p></div></article>
+<article class="card"><img src="05-persianas-enrollables.jpg" alt="Persianas enrollables" loading="lazy"><div class="card-content"><div class="ico">🏠</div><h3>Persianas</h3><p>Instalación y sustitución de persianas enrollables y sus componentes.</p></div></article>
+<article class="card"><img src="09-mosquiteras.jpg" alt="Mosquiteras enrollables y plisadas" loading="lazy"><div class="card-content"><div class="ico">🦟</div><h3>Mosquiteras</h3><p>Mosquiteras enrollables y plisadas fabricadas a medida para ventanas y puertas.</p></div></article>
+<article class="card"><img src="06-puertas-seguridad.jpg" alt="Puertas de entrada de seguridad" loading="lazy"><div class="card-content"><div class="ico">🔐</div><h3>Puertas de seguridad</h3><p>Puertas de entrada para viviendas y negocios y asesoramiento sobre sistemas de cierre.</p></div></article>
+<article class="card"><img src="07-cerrajeria.jpg" alt="Trabajos de cerrajería" loading="lazy"><div class="card-content"><div class="ico">🔒</div><h3>Cerrajería</h3><p>Rejas, vallas, puertas metálicas, herrajes y soluciones adaptadas a cada necesidad.</p></div></article>
+<article class="card"><img src="08-mantenimiento-reparaciones.jpg" alt="Mantenimiento y reparaciones" loading="lazy"><div class="card-content"><div class="ico">🛠️</div><h3>Reparaciones y mantenimiento</h3><p>Reparación de persianas, cambio de cintas y lamas, y mantenimiento de ventanas, puertas y toldos.</p></div></article>
 </div>
 </div>
 </section>
 
-<!-- SOBRE ALUMKA -->
-
-<section>
-
+<section class="grey">
 <div class="w about">
-
-<div class="about-box">
-
-<h2>Un servicio cercano y profesional</h2>
-
-<p>
-En ALUMKA estudiamos cada trabajo para ofrecerte
-una solución adaptada a tus necesidades.
-</p>
-
-<ul>
-<li>Más de 20 años de experiencia en montaje</li>
-<li>Presupuestos personalizados</li>
-<li>Atención directa</li>
-<li>Trabajos a medida</li>
-</ul>
-
-<a class="btn blue"
-href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20consultar%20un%20trabajo."
-target="_blank"
-rel="noopener">
-CONSULTAR POR WHATSAPP
-</a>
-
-</div>
-
-<div>
-
-<h2>Calidad y confianza</h2>
-
-<p>
-Trabajamos con materiales de calidad y buscamos
-la mejor solución para cada instalación.
-</p>
-
-<p>
-Te asesoramos desde el primer contacto, preparamos
-tu presupuesto y coordinamos el trabajo para ofrecerte
-un servicio profesional.
-</p>
-
-<p>
-Contacta con nosotros y cuéntanos qué necesitas.
-</p>
-
-</div>
-
+<div class="about-box"><h2>Un servicio cercano y profesional</h2><p>En ALUMKA estudiamos cada trabajo para ofrecerte una solución adaptada a tus necesidades.</p><ul><li>Más de 20 años de experiencia en montaje</li><li>Presupuestos personalizados</li><li>Atención directa</li><li>Instalaciones y reparaciones</li></ul><a class="btn blue" href="#presupuesto">SOLICITAR PRESUPUESTO</a></div>
+<div><h2>Calidad y confianza</h2><p>Te asesoramos desde el primer contacto, valoramos tu proyecto y coordinamos el trabajo para ofrecerte un servicio profesional.</p><p>Trabajamos en Gilet, Sagunto, Valencia y alrededores.</p><p>Cuéntanos qué necesitas y, si puedes, envíanos fotografías por WhatsApp para ayudarnos a valorar el trabajo.</p></div>
 </div>
 </section>
-
-<!-- GALERÍA DE TRABAJOS -->
 
 <section id="trabajos" class="grey">
-
 <div class="w">
-
-<div class="title">
-
-<h2>Nuestros trabajos realizados</h2>
-
-<p>
-Fotos y vídeos de nuestros trabajos e instalaciones.
-</p>
-
-</div>
-
+<div class="title"><h2>Trabajos e instalaciones realizadas</h2><p>Una muestra de trabajos reales de ALUMKA. Sustituye estas fotografías por imágenes de tus propias instalaciones.</p></div>
 <div class="gallery">
-
-<!-- FOTO MOSQUITERAS -->
-
-<figure>
-
-<img src="09-mosquiteras.jpg"
-alt="Mosquiteras enrollables y plisadas ALUMKA"
-loading="lazy">
-
-<figcaption>
-Mosquiteras enrollables y plisadas
-</figcaption>
-
-</figure>
-
-<!-- VÍDEO MOSQUITERAS -->
-
-<figure>
-
-<video controls playsinline preload="metadata"
-poster="09-mosquiteras.jpg">
-
-<source src="mosquiteras.mp4" type="video/mp4">
-
-Tu navegador no puede reproducir este vídeo.
-
-</video>
-
-<figcaption>
-Vídeo de nuestras mosquiteras
-</figcaption>
-
-</figure>
-
-<!-- FOTO PÉRGOLA -->
-
-<figure>
-
-<img src="10-pergola.jpg"
-alt="Pérgola instalada ALUMKA"
-loading="lazy">
-
-<figcaption>
-Pérgolas y espacios exteriores
-</figcaption>
-
-</figure>
-
+<figure><img src="trabajo-01.jpg" alt="Trabajo real de instalación de ALUMKA" loading="lazy"><figcaption>Instalaciones realizadas</figcaption></figure>
+<figure><img src="trabajo-02.jpg" alt="Trabajo real de ALUMKA" loading="lazy"><figcaption>Detalles y acabados</figcaption></figure>
+<figure><img src="trabajo-03.jpg" alt="Trabajo real de ALUMKA" loading="lazy"><figcaption>Proyectos terminados</figcaption></figure>
+<figure><img src="trabajo-04.jpg" alt="Trabajo real de ALUMKA" loading="lazy"><figcaption>Trabajos a medida</figcaption></figure>
+<figure><img src="trabajo-05.jpg" alt="Trabajo real de ALUMKA" loading="lazy"><figcaption>Montajes y reparaciones</figcaption></figure>
+<figure><img src="trabajo-06.jpg" alt="Trabajo real de ALUMKA" loading="lazy"><figcaption>Nuestro trabajo en imágenes</figcaption></figure>
 </div>
 </div>
 </section>
 
-<!-- OPINIONES -->
+<section id="presupuesto">
+<div class="w">
+<div class="title"><h2>Solicita tu presupuesto</h2><p>Rellena tus datos y explícanos qué necesitas. Recibiremos tu solicitud por WhatsApp.</p></div>
+<div class="form-wrap">
+<form id="quoteForm">
+<div class="form-grid">
+<div class="field"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" autocomplete="given-name" required placeholder="Tu nombre"></div>
+<div class="field"><label for="apellidos">Apellidos *</label><input id="apellidos" name="apellidos" autocomplete="family-name" required placeholder="Tus apellidos"></div>
+<div class="field full"><label for="direccion">Dirección *</label><input id="direccion" name="direccion" autocomplete="street-address" required placeholder="Calle, número y localidad"></div>
+<div class="field"><label for="cp">Código postal</label><input id="cp" name="cp" inputmode="numeric" autocomplete="postal-code" placeholder="Ej. 46500"></div>
+<div class="field"><label for="telefono">Teléfono de contacto</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Tu teléfono"></div>
+<div class="field full"><label for="mensaje">¿Qué trabajo necesitas? *</label><textarea id="mensaje" name="mensaje" required placeholder="Explícanos qué quieres instalar o reparar. Si tienes medidas, indícalas aquí."></textarea></div>
+</div>
+<button class="btn form-submit" type="submit">ENVIAR SOLICITUD POR WHATSAPP</button>
+<p class="form-note">Al pulsar el botón se abrirá WhatsApp con los datos escritos para que puedas revisar y enviar tu solicitud. También podrás adjuntar fotografías directamente en el chat.</p>
+</form>
+</div>
+</div>
+</section>
 
 <section id="opiniones">
-
 <div class="w">
-
-<div class="title">
-
-<h2>Opiniones de nuestros clientes</h2>
-
-<p>
-La confianza de nuestros clientes es nuestra mejor recomendación.
-</p>
-
-</div>
-
-<div class="reviews">
-
-<div class="stars">★★★★★</div>
-
-<h3>¿Has trabajado con ALUMKA?</h3>
-
-<p>
-Tu opinión nos ayuda a mejorar y a que otros clientes
-conozcan nuestro trabajo. Consulta las reseñas y
-déjanos tu valoración en Google.
-</p>
-
-<a class="btn blue"
-href="https://maps.app.goo.gl/2UhhkcadLjjQ2TMz6"
-target="_blank"
-rel="noopener">
-LEER OPINIONES REALES EN GOOGLE
-</a>
-
-</div>
+<div class="title"><h2>Opiniones de nuestros clientes</h2><p>La confianza de nuestros clientes es nuestra mejor recomendación.</p></div>
+<div class="reviews"><div class="stars">★★★★★</div><h3>¿Has trabajado con ALUMKA?</h3><p>Tu opinión nos ayuda a mejorar y a que otros clientes conozcan nuestro trabajo. Consulta las reseñas y déjanos tu valoración en Google.</p><a class="btn blue" href="https://maps.app.goo.gl/2UhhkcadLjjQ2TMz6" target="_blank" rel="noopener">LEER OPINIONES EN GOOGLE</a></div>
 </div>
 </section>
-
-<!-- CONTACTO DIRECTO -->
 
 <section class="cta">
-
-<div class="w">
-
-<h2>¿Necesitas un presupuesto?</h2>
-
-<p>
-Cuéntanos qué necesitas y envíanos fotos de tu proyecto
-por WhatsApp.
-</p>
-
-<a class="btn white"
-href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20pedir%20un%20presupuesto."
-target="_blank"
-rel="noopener">
-CONTACTAR POR WHATSAPP
-</a>
-
-</div>
+<div class="w"><h2>¿Necesitas ayuda con una instalación o reparación?</h2><p>Contacta con ALUMKA y cuéntanos qué necesitas.</p><a class="btn white" href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener">CONTACTAR POR WHATSAPP</a></div>
 </section>
-
-<!-- CONTACTO -->
 
 <section id="contacto">
-
 <div class="w">
-
-<div class="title">
-
-<h2>Contacta con ALUMKA</h2>
-
-<p>
-Gilet, Sagunto, Puerto de Sagunto, Valencia y alrededores.
-</p>
-
-</div>
-
+<div class="title"><h2>Contacta con ALUMKA</h2><p>Gilet, Sagunto, Puerto de Sagunto, Valencia y alrededores.</p></div>
 <div class="contact">
-
-<div>
-
-<h3>📞 Teléfono</h3>
-
-<a href="tel:+34641621259">
-641 621 259
-</a>
-
-</div>
-
-<div>
-
-<h3>📧 Correo electrónico</h3>
-
-<a href="mailto:alumka.es@gmail.com">
-alumka.es@gmail.com
-</a>
-
-</div>
-
-<div>
-
-<h3>📲 Instagram</h3>
-
-<a href="https://www.instagram.com/alumka.es/"
-target="_blank"
-rel="noopener">
-Síguenos en Instagram
-</a>
-
-</div>
-
+<div><h3>📞 Teléfono</h3><a href="tel:+34641621259">641 621 259</a></div>
+<div><h3>📧 Correo electrónico</h3><a href="mailto:alumka.es@gmail.com">alumka.es@gmail.com</a></div>
+<div><h3>📲 Instagram</h3><a href="https://www.instagram.com/alumka.es/" target="_blank" rel="noopener">Síguenos en Instagram</a></div>
 </div>
 </div>
 </section>
-
 </main>
 
-<!-- PIE DE PÁGINA -->
+<footer>© 2026 ALUMKA · Aluminio y PVC · Cristalería · Toldos · Pérgolas · Persianas · Cerrajería · Reparaciones y mantenimiento</footer>
+<a class="float" href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20pedir%20un%20presupuesto." target="_blank" rel="noopener" aria-label="Contactar con ALUMKA por WhatsApp">WhatsApp</a>
 
-<footer>
-
-© 2026 ALUMKA · Carpintería de aluminio y PVC ·
-Toldos · Persianas · Mosquiteras · Cerrajería · Mantenimiento
-
-</footer>
-
-<!-- WHATSAPP FLOTANTE -->
-
-<a class="float"
-href="https://wa.me/34641621259?text=Hola%20ALUMKA%2C%20quiero%20pedir%20un%20presupuesto."
-target="_blank"
-rel="noopener"
-aria-label="Contactar con ALUMKA por WhatsApp">
-
-WhatsApp
-
-</a>
-
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function(event){
+  event.preventDefault();
+  const data = new FormData(this);
+  const message = [
+    'Hola ALUMKA, quiero solicitar un presupuesto.',
+    '',
+    'Nombre: ' + data.get('nombre'),
+    'Apellidos: ' + data.get('apellidos'),
+    'Dirección: ' + data.get('direccion'),
+    'Código postal: ' + (data.get('cp') || 'No indicado'),
+    'Teléfono: ' + (data.get('telefono') || 'No indicado'),
+    '',
+    'Trabajo que necesito:',
+    data.get('mensaje')
+  ].join('\n');
+  const url = 'https://wa.me/34641621259?text=' + encodeURIComponent(message);
+  window.open(url, '_blank', 'noopener');
+});
+</script>
 </body>
 </html>
